@@ -91,7 +91,7 @@
     ]
   },
   "stats": [
-    { "value": "92.3%", "label": "mAP50 Score" },
+    { "value": "16", "label": "Assembly Steps" },
     { "value": "13+", "label": "Inference it/s" },
     { "value": "17K+", "label": "Images Trained" },
     { "value": "90K+", "label": "Annotations" }
@@ -122,7 +122,7 @@
       { "type": "orange", "value": "> Compiling experience protocols..." },
       { "type": "yellow", "value": "System Ready:" },
       { "type": "white", "value": "I'm an AI Engineer" },
-      { "type": "white", "value": "mAP50: 92.3%  ·  Inference: 13+ FPS" },
+      { "type": "white", "value": "16-step assembly check  ·  13+ FPS" },
       { "type": "white", "value": "Chennai, India" },
       { "type": "gap" },
       { "type": "cmd", "value": "root@cyber : ~ $ ls skills" },
@@ -144,7 +144,7 @@
         "company": "Defect Scanner",
         "period": "Jul 2025 – Jan 2026",
         "bullets": [
-          "Trained YOLO on 17K+ images (90K+ CVAT annotations) — achieved mAP50 of <strong>92.3%</strong> with stable inference at <strong>13+ FPS</strong> in live production.",
+          "Trained YOLO on 17K+ images (90K+ CVAT annotations) — stable inference at <strong>13+ FPS</strong> in live production.",
           "Layered centroid-based spatial validation to confirm tool presence within predefined work zones; introduced temporal smoothing and state-machine tracking to suppress false positives from motion blur and operator hand overlap.",
           "Integrated hardware alert system (tower lamp + buzzer) for real-time enforcement — reduced manual inspection effort by <strong>~40%</strong>.",
           "Built and deployed Docker-ready Flask REST API with live monitoring dashboard. Full pipeline: CVAT annotation → training → deployment → production monitoring."
@@ -185,8 +185,8 @@
       "badgeStyle": "green",
       "tags": ["YOLOv12x", "OpenCV", "Flask", "Docker", "CVAT"],
             "description": "A fixed-camera vision system that checks drill-tightening compliance and catches missed circlip / interlock fitments on the assembly line. Frame-by-frame detection alone wasn't reliable enough, so I built a logic layer on top — centroid ROI checks, a state machine, and temporal smoothing — that turns noisy detections into a compliance signal the floor can actually trust.",
-      "link": "https://github.com/Tejakumar02/AL-Tower-Assembly-Inspector.git",
-      "linkLabel": "View Repository ↗",
+      "link": "https://github.com/Tejakumar02",
+      "linkLabel": "View My GitHub ↗",
       "designDecisions": {
         "title": "Design Decisions",
         "bullets": [
@@ -196,7 +196,7 @@
         ]
       },
       "metrics": [
-        { "key": "mAP50", "val": "92.3%" },
+        { "key": "Steps", "val": "16" },
         { "key": "Inference", "val": "13+ FPS" },
         { "key": "Compliance", "val": "~95%" },
         { "key": "Manual ↓", "val": "~40%" },
@@ -234,7 +234,7 @@
       "title": "QC Workflow Automation",
       "fallbackIcon": "📄",
       "tags": ["PyMuPDF", "Streamlit", "OpenPyXL"],
-      "description": "Replaced a fully manual QC process with batch PDF processing — pulls 35+ structured fields across 50+ PDFs per run and outputs a formatted Excel report. Cut review time by roughly 90%.",
+      "description": "Replaced a fully manual QC process with batch PDF processing — pulls 30+ structured fields across 50+ PDFs per run and outputs a formatted Excel report. Cut review time by roughly 90%.",
       "link": "https://github.com/Tejakumar02/QC-Workflow-AutomationSystem.git",
       "linkLabel": "View Repository ↗"
     },
