@@ -38,6 +38,7 @@ import {
 const portfolioData = portfolioDataRaw as PortfolioData;
 
 const jobTechTags: Record<string, string[]> = {
+  j0: ["Python", "Selenium", "Playwright", "OCR", "PostgreSQL", "Linux"],
   j1: [
     "YOLOv8",
     "OpenCV",
