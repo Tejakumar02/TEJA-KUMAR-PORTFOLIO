@@ -139,6 +139,18 @@
   "experience": {
     "jobs": [
       {
+        "id": "j0",
+        "title": "Python Intern",
+        "company": "Rapid Acceleration Partners",
+        "period": "Aug 2026 – Present",
+        "bullets": [
+          "Support <strong>60+ live automation bots</strong> for US car dealerships, built with Python, Selenium and Linux. Set up bots for new dealers and check their CRM leads and prices.",
+          "Built a pricing-site integration end to end in Selenium: login, VIN search, mileage, offer price and vehicle history report, with trim, colours and options picked through an <strong>ML API</strong>.",
+          "Automated my daily bot check with <strong>Playwright and OCR</strong>: it finds bots with missing prices, then reads their screenshots and logs to report why.",
+          "Built saved column settings for the lead dashboard: a <strong>PostgreSQL</strong> table keeps each user's columns, so they load on any computer."
+        ]
+      },
+      {
         "id": "j1",
         "title": "AI Engineer Intern",
         "company": "Defect Scanner",
